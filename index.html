@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TradeX - Virtual Stock Simulator</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="background-glow"></div>
+
+  <aside class="sidebar">
+    <h1>📈 TradeX</h1>
+
+    <nav>
+      <a href="#">Dashboard</a>
+      <a href="#">Market</a>
+      <a href="#">Portfolio</a>
+      <a href="#">History</a>
+    </nav>
+
+    <button id="themeToggle">Toggle Theme</button>
+  </aside>
+
+  <main class="main-content">
+
+    <section class="hero">
+      <div>
+        <h2>Virtual Trading Simulator</h2>
+        <p>Practice stock trading with live simulated market movements.</p>
+      </div>
+
+      <div class="live-market">
+        <span class="dot"></span>
+        Live Market
+      </div>
+    </section>
+
+    <section class="stats-grid">
+
+      <div class="glass-card">
+        <h3>Wallet Balance</h3>
+        <p id="balance">₹100000</p>
+      </div>
+
+      <div class="glass-card">
+        <h3>Portfolio Value</h3>
+        <p id="portfolioValue">₹0</p>
+      </div>
+
+      <div class="glass-card">
+        <h3>Total Profit/Loss</h3>
+        <p id="profitLoss">₹0</p>
+      </div>
+
+    </section>
+
+    <section class="market-panel glass-card">
+
+      <div class="market-top">
+        <h2>Stock Market</h2>
+
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search stocks..."
+        />
+      </div>
+
+      <div id="stockList" class="stock-grid"></div>
+
+    </section>
+
+    <section class="chart-wrapper glass-card">
+      <div class="chart-top">
+        <h2>Live Market Chart</h2>
+      </div>
+
+      <canvas id="marketChart"></canvas>
+    </section>
+
+    <section class="portfolio-wrapper glass-card">
+      <h2>Your Portfolio</h2>
+
+      <div id="portfolio"></div>
+    </section>
+
+    <section class="history-wrapper glass-card">
+      <h2>Transaction History</h2>
+
+      <ul id="history"></ul>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
